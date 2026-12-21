@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: '@local/ui-comfort',
+  id: 'dsh-ui-comfort',
   factory(require) {
     const React = require('react')
     const h = React.createElement
