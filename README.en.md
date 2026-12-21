@@ -55,7 +55,7 @@ DSH's built-in font-size control applies only to conversation content (text, cod
 - "Conversation stays unchanged" covers the entire main session view: header, conversation/trajectory tabs, tool steps, composer and its inline menus. Sidebars, settings, plugin pages, menus, dialogs, the right sidebar and their floating controls scale with the interface.
 - Normal right-sidebar push mode, fullscreen right sidebar, the sidebar drag handle and dialog bounds are accounted for. Dialog content scrolls internally in short windows.
 - The plugin makes no network requests, reads no files and sends no telemetry. It does not modify models, session history or the built-in chat font sizes.
-- Runtime imports are limited to DSH's `react` loader entry and its `@deepseek-ai/schemastery` schema package, both declared as `peerDependencies`.
+- The browser half obtains `react` from DSH's module loader (no bundled React). The Host schema uses `@deepseek-ai/schemastery` 3.20.1 and installs it as a small runtime dependency.
 
 ## Remove
 
